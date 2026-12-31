@@ -1,6 +1,6 @@
 # World Video Camera: recording module
 
-Client module for the Garry's Mod addon **World Video Camera (MP4)**. It lets a camera placed in the game record real `.mp4` files. The Workshop does not accept DLL files, so the module is downloaded here.
+Client module for the Garry's Mod addon **World Video Camera**. It lets a camera placed in the game record real `.mp4` files. The Workshop does not accept DLL files, so the module is downloaded here.
 
 **[Download the latest version](https://github.com/delta1777/gmod-world-video-camera/releases/latest)** (`world_video_camera_module.zip`)
 

@@ -1,0 +1,22 @@
+World Video Camera: recording module
+====================================
+
+ENGLISH
+1. Close the game.
+2. Open the game folder: Steam > Garry's Mod > Manage > Browse local files.
+3. Copy the "garrysmod" folder from this archive over the one in the game folder.
+   The files must end up here:
+     GarrysMod/garrysmod/lua/bin/gmcl_vcam_win64.dll   (64-bit game)
+     GarrysMod/garrysmod/lua/bin/gmcl_vcam_win32.dll   (32-bit game)
+4. Start the game. To remove the module, delete these two files.
+Windows only. The source code is in the "source" folder.
+
+РУССКИЙ
+1. Закрой игру.
+2. Открой папку игры: Steam > Garry's Mod > Управление > Просмотреть локальные файлы.
+3. Скопируй папку "garrysmod" из архива поверх такой же в папке игры.
+   Файлы должны лежать здесь:
+     GarrysMod/garrysmod/lua/bin/gmcl_vcam_win64.dll   (64-битная игра)
+     GarrysMod/garrysmod/lua/bin/gmcl_vcam_win32.dll   (32-битная игра)
+4. Запусти игру. Чтобы удалить модуль, удали эти два файла.
+Только Windows. Исходный код лежит в папке "source".
